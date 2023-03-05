@@ -9,10 +9,9 @@ The project's purpose is to ensure that the user who is visually blind is capabl
 4. Pull data from LTA's datamall API pertaining bus numbers and their arrival timing.
 5. Using a free vocal synthesizer(Voicevox) to reply the user on the bus details such as bus arrival/bus has arrived/estimated time of arrival.
 
-
-5a. Should the bus have not reached the destination, put on vocal the estimated time of arrival and remind the user to keep the earbud/device on for further prompting of time such that the user would know.
-5b. Should the bus have arrived, put the vocal on repeat that the bus number has currently arrived.
-5c. Should the bus leave, reset the program.
+6. Should the bus have not reached the destination, put on vocal the estimated time of arrival and remind the user to keep the earbud/device on for further prompting of time such that the user would know.
+6. Should the bus have arrived, put the vocal on repeat that the bus number has currently arrived.
+6. Should the bus leave, reset the program.
 
 
 Problems regarding this program:
